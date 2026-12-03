@@ -3,40 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wizytówka</title>
+  <title>Nazwa lub Imię i Nazwisko — Wizytówka</title>
   <style>
+    :root {
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --accent: #0f4c81;
+      --accent-hover: #09355c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      font-family: system-ui, sans-serif;
-      background: #f4f5f7;
-      color: #1f2937;
+      padding: 1.5rem;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
       display: grid;
       place-items: center;
       min-height: 100vh;
+      line-height: 1.5;
     }
 
     .card {
-      background: #ffffff;
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
       padding: 2rem;
-      border-radius: 12px;
-      max-width: 420px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      border-radius: 14px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
     }
 
-    a {
+    .role {
+      margin: 0 0 0.4rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.75rem;
+      line-height: 1.2;
+    }
+
+    .bio {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+    }
+
+    .contact {
+      margin: 0 0 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .contact a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
       display: inline-block;
-      margin-top: 1rem;
-      color: #0f4c81;
+      padding: 0.75rem 1.25rem;
+      background: var(--accent);
+      color: #ffffff;
       text-decoration: none;
       font-weight: 600;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
     }
   </style>
 </head>
 <body>
   <main class="card">
-    <h1>Jan Kowalski</h1>
-    <p>Proste strony wizytówki i małe narzędzia sieciowe.</p>
-    <a href="mailto:kontakt@przyklad.pl">Napisz wiadomość</a>
+    <p class="role">Krótka rola lub specjalizacja</p>
+    <h1>Imię i Nazwisko</h1>
+    <p class="bio">
+      Krótki, konkretny opis w jednym lub dwóch zdaniach — czym się zajmujesz i komu pomagasz.
+    </p>
+    <p class="contact">
+      E-mail: <a href="mailto:kontakt@przyklad.pl">kontakt@przyklad.pl</a><br>
+      Telefon: <a href="tel:+48000000000">+48 000 000 000</a>
+    </p>
+    <a class="btn" href="mailto:kontakt@przyklad.pl">Skontaktuj się</a>
   </main>
 </body>
 </html>
